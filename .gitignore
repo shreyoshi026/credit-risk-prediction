@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project data
+data/raw/*.csv
+data/processed/*.csv
+
+# Large/local model artifacts
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
